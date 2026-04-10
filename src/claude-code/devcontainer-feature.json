@@ -1,0 +1,10 @@
+{
+    "id": "claude-code",
+    "version": "0.1.0",
+    "name": "Claude Code",
+    "description": "Installs the Claude Code CLI (claude) using the official Anthropic installer.",
+    "documentationURL": "https://github.com/kamilturek/devcontainer-features/tree/main/src/claude-code",
+    "installsAfter": [
+        "ghcr.io/devcontainers/features/common-utils"
+    ]
+}
